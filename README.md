@@ -1,4 +1,6 @@
 ## Hi there 👋
+I'm Manoj bhandari from Nepal,16-yrs old,reading in grade(10)
+ and I'm passionate about AI,security,critical thinking and solving real world-problems
 
 <!--
 **Manojbhandari-opss/Manojbhandari-opss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
